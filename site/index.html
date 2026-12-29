@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="A local release readiness checklist for a static website CI demonstration.">
+  <title>Release Ready | CI demonstration</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="layout">
+    <header>
+      <p class="eyebrow">Static website · Jenkins CI demo</p>
+      <h1>Release readiness</h1>
+      <p>A manual checklist for reviewing a static build. Selecting an item does not run a pipeline or report actual CI status.</p>
+    </header>
+    <section class="panel" aria-labelledby="checklist-title">
+      <div class="panel-heading">
+        <h2 id="checklist-title">Pre-release checklist</h2>
+        <output id="status" aria-live="polite">0 of 4 checked</output>
+      </div>
+      <label for="progress" class="sr-only">Checklist completion</label>
+      <progress id="progress" value="0" max="4">0 of 4</progress>
+      <fieldset>
+        <legend class="sr-only">Manual release checks</legend>
+        <label class="item"><input type="checkbox" data-check><span><strong>Validate source</strong><small>Check required files and local references.</small></span></label>
+        <label class="item"><input type="checkbox" data-check><span><strong>Run tests</strong><small>Review structural assertions and JavaScript tests.</small></span></label>
+        <label class="item"><input type="checkbox" data-check><span><strong>Package build</strong><small>Confirm the expected files and checksums.</small></span></label>
+        <label class="item"><input type="checkbox" data-check><span><strong>Review smoke results</strong><small>Confirm the packaged page and resources respond locally.</small></span></label>
+      </fieldset>
+      <button id="reset" type="button">Reset checklist</button>
+      <noscript><p>JavaScript is disabled. Checkboxes remain usable; automatic progress and reset are unavailable.</p></noscript>
+    </section>
+    <footer>Demonstration only · No external services or credentials required</footer>
+  </main>
+</body>
+</html>
