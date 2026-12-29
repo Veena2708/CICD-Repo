@@ -1,0 +1,23 @@
+:root { --ink: #172f3d; --muted: #46616e; --blue: #135b74; --surface: #ffffff; --line: #c1d4db; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #eef4f6; color: var(--ink); font: 16px/1.6 system-ui, sans-serif; }
+.layout { width: min(680px, calc(100% - 32px)); margin: 7vh auto 40px; }
+.eyebrow { text-transform: uppercase; color: var(--blue); font-size: 12px; letter-spacing: .08em; font-weight: 700; margin: 0 0 8px; }
+h1 { font-size: clamp(32px, 6vw, 49px); line-height: 1.08; letter-spacing: -.045em; margin: 0 0 12px; }
+header > p:last-child { color: var(--muted); max-width: 580px; margin: 0 0 28px; }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: clamp(20px, 4vw, 32px); box-shadow: 0 12px 32px rgba(23,47,61,.08); }
+.panel-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; }
+h2 { margin: 0; font-size: 22px; letter-spacing: -.03em; }
+output { color: var(--blue); font-size: 14px; font-weight: 700; }
+progress { display: block; width: 100%; height: 12px; accent-color: var(--blue); margin: 14px 0 22px; }
+fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.item { display: flex; align-items: flex-start; gap: 12px; padding-block: 14px; border-top: 1px solid var(--line); cursor: pointer; }
+.item input { width: 20px; height: 20px; margin: 3px 0 0; accent-color: var(--blue); flex: none; }
+.item strong, .item small { display: block; }
+.item small { color: var(--muted); margin-top: 3px; font-size: 13px; }
+button { font: inherit; font-weight: 650; padding: 10px 16px; background: var(--blue); color: white; border: 0; border-radius: 8px; cursor: pointer; margin-top: 12px; }
+button:hover { background: #10465a; }
+:focus-visible { outline: 3px solid #3c839e; outline-offset: 4px; }
+footer { color: var(--muted); margin-top: 20px; font-size: 13px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 430px) { .layout { margin-top: 32px; } .panel-heading { align-items: flex-start; flex-direction: column; } }
